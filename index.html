@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meme Machine 🔥 — Instant Meme Generator</title>
+<meta name="description" content="Make memes in seconds. Pick a template, add your text, download.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔥 Meme Machine</h1>
+    <p class="tagline">Pick a template or upload your own. Add text. Download. Done.</p>
+  </header>
+
+  <main>
+    <section class="panel templates-panel">
+      <h2>1. Choose a template</h2>
+      <div class="upload-row">
+        <label class="upload-btn">
+          📁 Upload image
+          <input type="file" id="fileInput" accept="image/*" hidden>
+        </label>
+      </div>
+      <div id="templateGrid" class="template-grid">
+        <p class="loading">Loading templates…</p>
+      </div>
+    </section>
+
+    <section class="panel editor-panel">
+      <h2>2. Edit your meme</h2>
+      <div class="canvas-wrap">
+        <canvas id="memeCanvas" width="600" height="600"></canvas>
+        <p id="canvasHint" class="hint">Choose a template or upload an image to start →</p>
+      </div>
+
+      <div class="controls" id="controls" hidden>
+        <label>Top text
+          <input type="text" id="topText" placeholder="ONE DOES NOT SIMPLY">
+        </label>
+        <label>Bottom text
+          <input type="text" id="bottomText" placeholder="WALK INTO MORDOR">
+        </label>
+
+        <div class="control-row">
+          <label>Font size
+            <input type="range" id="fontSize" min="20" max="100" value="48">
+          </label>
+          <label>Text color
+            <input type="color" id="textColor" value="#ffffff">
+          </label>
+          <label>Outline color
+            <input type="color" id="outlineColor" value="#000000">
+          </label>
+        </div>
+
+        <button id="downloadBtn" class="primary-btn">⬇️ Download Meme</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built in one sitting. No login, no tracking, no nonsense. 🫡</p>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
